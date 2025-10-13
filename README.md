@@ -10,3 +10,5 @@ Sistem korpe razvijen je kombinacijom JavaScript-a, Node-a i SQL-a. Kada korisni
 Racun sadrzi: ID korisnika, ukupnu cijenu, količinu proizvoda, tip plaćanja (pouzece, klarna, paypal).
 
 Nakon toga, sadržaj korpe se briše, a korisniku se prikazuje prazan interfejs, čime je simuliran završetak kupovine.
+
+*Projekat nije do kraja zavrsen, vecina proizvoda ne postoji ili nije implementovana na dobar nacin. To je zbog vremenskog ogranicenja (imao sam samo 10 dana da uradim od nule) i samo je simulacija bila potrebna da se prikaze.*
