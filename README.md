@@ -1,13 +1,7 @@
 # Retro-Games-Hub
 Ovaj projekat predstavljao je demonstraciju praktičnog znanja iz oblasti Node.js, Express.js, SQL i JavaScript-a, sa posebnim fokusom na razvoj korisničkog interfejsa, responzivni dizajn, rad sa JSON formatom i implementaciju osnovnih funkcionalnosti web aplikacije.
 
-Aplikacija funkcioniše lokalno, koristeći http-server u kombinaciji sa Node.js fajlom koji definiše sve ključne API endpoint-e:
-    - registraciju korisnika
-    - prijavu 
-    - brisanje korisničkih naloga
-    - prikaz proizvoda
-    - uređivanje i dodavanje novih proizvoda
-    - povezivanje sa bazom podataka
+Aplikacija funkcioniše lokalno, koristeći http-server u kombinaciji sa Node.js fajlom koji definiše sve ključne API endpoint-e: registraciju korisnika, prijavu, brisanje korisničkih naloga, prikaz proizvoda, uređivanje i dodavanje novih proizvoda, povezivanje sa bazom podataka.
 
 Iako je JSON fajl korišćen samo u svrhu demonstracije formatiranja i prikaza podataka na stranici, ostatak aplikacije oslanja se na realnu obradu podataka putem SQL baze, jer je tako zadatak zahtjevao.
 
