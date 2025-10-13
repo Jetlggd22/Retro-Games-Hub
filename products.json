@@ -1,0 +1,28 @@
+{
+    "products":
+    [
+        {
+            "id": 1,
+            "name": "Playstation 1",
+            "category": "Console",
+            "description":"The PlayStation 1 revolutionized gaming with its 3D graphics, CD-based games, and an unforgettable library of titles. It became a cultural icon and set the stage for modern gaming.",
+            "image": "Images/PS1.png"
+        },
+
+        {
+            "id": 2,
+            "name": "Super Mario Bros",
+            "category": "Game",
+            "description":"Classic NES game. Jump and stomp your way through lands, castles, pipes and more to save the princess.",
+            "image": "Images/RG_SMB.jpg"
+        },
+
+        {
+            "id": 3,
+            "name": "Nintendo 64 Expansion Pak",
+            "description": "Upgrade your N64's memory for enhanced graphics and smoother gameplay in select titles like *Majora's Mask* and *Donkey Kong 64*.",
+            "category": "Accessory",
+            "image": "Images/RG_NEP.png"
+        }
+    ]
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Games Hub</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="Styles/style.css">
+    <link rel="icon" href="Images/RG_Logo.png">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="Images/RG_Logo.png" alt="Logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="Index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Games.html">Games</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Consoles.html">Consoles</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Accessories.html">Accessories</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex align-items-center">
+                        <a href="Cart.html" class="me-2">
+                            <img src="Images/RG_CART.png" style="height: 100px; transition: 0.2s;" 
+                                 onmouseover="this.style.transform='scale(1.2)';" 
+                                 onmouseout="this.style.transform='scale(1)';"
+                                 alt="">
+                        </a>
+                        <form class="d-flex" id="searchForm">
+                            <input type="text" id="search-input" placeholder="Search products...">
+                            <select class="form-select me-2" id="category-select">
+                                <option value="">All Categories</option>
+                                <option value="Console">Consoles</option>
+                                <option value="Game">Games</option>
+                                <option value="Accessory">Accessories</option>
+                            </select>
+                            <button class="btn btn-outline-success" type="submit"><img src="Images/search.png" style = "height: 20px; width: 20px; " alt=""></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container py-5">
+        <h1 class="mb-4">Found Products</h1>
+        <div id="products-container" class="row row-cols-1 row-cols-md-3 g-4"></div>
+    </div>
+    <footer class="bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>About Us</h5>
+                    <p>Current Date is: <i><span id = "currentDate">Current Date</span></i></p>
+                    <p> We're passionate about bringing back the nostalgia of classic consoles and games, offering a curated selection of vintage titles and accessories. Our mission is to connect gamers with the timeless experiences that shaped the industry. Whether you're a seasoned collector or just discovering the joy of retro gaming, we're here to help you relive the magic. </p>
+                
+                    
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="Games.html">Games</a></li>
+                        <li><a href="Consoles.html">Consoles</a></li>
+                        <li><a href="Accessories.html">Accessories</a></li>
+                        <li><a href = "Register.html">Register</a></li>
+                        <li><a href="Login.html">Login</a></li>
+                        <li><a href="Membership.html">Memberships</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact Us</h5>
+                    <p>Get in touch with us for any inquiries.</p>
+                    <ul>
+                        <li>Email: <a href="mailto:info@retrogameshub.com">info@retrogameshub.com</a></li>
+                        <li>Phone: +1234567890</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+   <script src = "Javascript/date.js"></script>
+    <script>
+
+        document.addEventListener('DOMContentLoaded', () => {
+            setupSearchForm();
+            fetchProducts();
+        });
+        
+        async function fetchProducts() {
+            try {
+                const response = await fetch('http://localhost:3000/api/products');
+                const products = await response.json();
+                displayProducts(products);
+            } catch (error) {
+                console.error('Error:', error);
+            }
+        }
+        
+        function displayProducts(products) {
+            const container = document.getElementById('products-container');
+            container.innerHTML = '';
+            
+            if (products.length === 0) {
+                container.innerHTML = '<div class="col-12"><p>No products found.</p></div>';
+                return;
+            }
+            
+            products.forEach(product => {
+                const productElement = document.createElement('div');
+                productElement.className = 'col';
+                productElement.innerHTML = `
+                    <div class="card h-100">
+                         <img src="${product.image_url}" id = "product-image" class="card-img-top" alt="${product.name}">
+
+                        <div class="card-body">
+                            <h3 class="card-title" id = "product-name">${product.name}</h3>
+                            <p class="card-text">${product.description}</p>
+                            <p class="card-text fw-bold" id = "product-price">$${product.price}</p>
+                            <p class="card-text"><small class="text-muted">Category: ${product.category}</small></p>
+                            
+                        </div>
+                    </div>
+                `;
+                container.appendChild(productElement);
+            });
+        }
+        
+        function setupSearchForm() {
+    const searchForm = document.getElementById('searchForm');
+    
+    searchForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        const searchInput = document.getElementById('search-input').value;
+        const categorySelect = document.getElementById('category-select').value;
+        
+        let url = 'http://localhost:3000/api/products/search?';  // Always use localhost:3000
+        const params = [];
+        
+        if (searchInput) {
+            params.push(`query=${encodeURIComponent(searchInput)}`);
+        }
+        
+        if (categorySelect) {
+            params.push(`category=${encodeURIComponent(categorySelect)}`);
+        }
+        
+        url += params.join('&');
+        
+        try {
+            const response = await fetch(url);
+            const products = await response.json();
+            displayProducts(products);
+        } catch (error) {
+            console.error('Error:', error);
+        }
+    });
+}
+
+
+        document.getElementById("searchForm").addEventListener("submit", function (event) {
+  event.preventDefault(); 
+
+  const searchQuery = document.getElementById("search").value.toLowerCase();
+  const selectedCategory = document.getElementById("categorySelect").value.toLowerCase();
+
+  const params = new URLSearchParams();
+  params.append("search", searchQuery);
+  params.append("category", selectedCategory);
+
+  window.location.href = "Result.html?" + params.toString();
+});
+
+       
+    </script>
+</body>
+</html>

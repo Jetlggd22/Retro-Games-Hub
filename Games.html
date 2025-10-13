@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGH - Games</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="Styles/style.css">
+    <link rel="icon" href="Images/RG_Logo.png">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="Index.html">
+                    <img src="Images/RG_Logo.png" alt="Logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="Index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Games.html">Games</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Consoles.html">Consoles</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Accessories.html">Accessories</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex align-items-center">
+                        <a href="Cart.html" class="me-2">
+                            <img src="Images/RG_CART.png" style="height: 100px; transition: 0.2s;" 
+                                 onmouseover="this.style.transform='scale(1.2)';" 
+                                 onmouseout="this.style.transform='scale(1)';"
+                                 alt="">
+                        </a>
+                        <a href="Search.html"><button class="btn btn-outline-success" type="submit"><img src="Images/search.png" style="height:20px;align-self: center; width: 20px;" alt=""></button></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <section class="hero" style="height: auto; display: flex; flex-direction: column; justify-content: center; align-items: center; background-color: #333; color: white; padding: 20px;">
+    <h1 style="font-size: 30px;">Relive The Nostalgia Of Retro Gaming</h1>
+    <center><p style="font-size: 18px; color: #9F4282;">Explore our collection of classic games. <br>Ranging from the early beggings of the 80s to the more later retro releases in the early 2000s. </p></center>
+</section>
+
+    <main>
+        <div class = "container" style = "text-align:center; color:blue;">Spring Discount - everything 15% off! Use code SPRING15 at checkout.
+        <div  id = "action" style = "width: 100%;text-align: center; background-color: orange; font-size: 30px;"></div></div>
+        <section class="featured">
+            <div class="container">
+                <h2>Adventure</h2> 
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card">
+                            <img src="Images/RG_SMB.jpg" class="card-img-top" alt="Game Image">
+                            <div class="card-body">
+                                <h5 class="card-title"><b>Super Mario Bros.</b></h5>
+                                <p><i>Nintendo, 1985</i></p>
+                                <p class="card-text">Classic NES game. Jump and stomp your way through lands, castles, pipes and more to save the princess.</p>
+                               <a href="RG_SuperMarioBros.html"><button class="btn btn-primary">View Details</button></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <img src="Images/RG_LOZ.jpg" class="card-img-top" alt="Game Image">
+                            <div class="card-body">
+                                <h5 class="card-title"><b>The Legend of Zelda</b></h5>
+                                <p><i>Nintendo, 1986</i></p>
+                                <p class="card-text">Action-adventure game for NES. Massive world, explore dungeons, collect items and defeat the mighty Ganon to rescue the princess and restore the Triforce in the land of Hyrule.</p>
+                                <a href="RG_LegendOfZelda.html"><button class="btn btn-primary">View Details</button></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <img src="Images/RG_STH.jpg" style="height:208px" class="card-img-top" alt="Game Image">
+                            <div class="card-body">
+                                <h5 class="card-title"><b>Sonic The Hedgehog</b></h5>
+                                <p><i>SEGA, 1991</i></p>
+                                <p class="card-text">Classic platformer for Sega Genesis. Race through colorful zones, collect rings, and battle Dr. Robotnik to save trapped animals and stop his evil plans.</p>
+                                <a href="RG_SonicTheHedgehog.html"><button class="btn btn-primary">View Details</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <section class="featured">
+                <div class="container">
+                    <h2>Action</h2> 
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="Images/RG_DOOM.png" class="card-img-top" alt="Game Image">
+                                <div class="card-body">
+                                    <h5 class="card-title"><b>DOOM</b></h5>
+                                    <p><i>ID Software, 1993</i></p>
+                                    <p class="card-text">Grandfather of all first person shooters. Wield big guns, listen to heavy metal and plow your way through Satans minions on Mars. </p>
+                                    <a href="RG_DOOM.html"><button class="btn btn-primary">View Details</button></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="Images/RG_MKT.jpg" class="card-img-top" alt="Game Image">
+                                <div class="card-body">
+                                    <h5 class="card-title"><b>Mortal Kombat Trilogy</b></h5>
+                                    <p><i>Midway, 1997</i></p>
+                                    <p class="card-text">Brutal, action-packed and unforgiving. All of the 27 fighters appear in one game. Hack, slash, rip, tear and befriend your enemies.</p>
+                                    <button class="btn btn-primary">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="Images/RG_MGS.avif" class="card-img-top" alt="Game Image">
+                                <div class="card-body">
+                                    <h5 class="card-title"><b>Metal Gear Solid</b></h5>
+                                    <p><i>Konami, 1998</i></p>
+                                    <p class="card-text">Relive what is means to be a hero. Face off powerful foes, uncover dark secrets, use your wits and stop the nuclear threat.</p>
+                                    <button class="btn btn-primary">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="featured">
+                <div class="container">
+                    <h2>Racing</h2> 
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="Images/smk.JPG"  class="card-img-top" alt="Game Image">
+                                <div class="card-body">
+                                    <h5 class="card-title"><b>Super Mario Kart</b></h5>
+                                    <p>Nintendo, 1992</p>
+                                    <p class="card-text">Race through crazy tracks, dodge wild obstacles, and use power-ups to gain the edge in this fun, fast-paced racing adventure. Choose your favorite Mario character—Mario, Luigi, Bowser, and more.</p>
+                                    <button class="btn btn-primary">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="Images/gt.jpg" style="height: 300px;" class="card-img-top" alt="Game Image">
+                                <div class="card-body">
+                                    <h5 class="card-title"><b>Gran Turismo</b></h5>
+                                    <p>Sony Interactive Entertainment, 1997</p>
+                                    <p class="card-text">Experience the thrill of driving over 140 cars on realistic tracks with unparalleled attention to detail. Test your skills in a true-to-life driving simulation, and become the ultimate racing champion.</p>
+                                    <button class="btn btn-primary">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="Images/nfs.jpg" style="height: 250px;" class="card-img-top" alt="Game Image">
+                                <div class="card-body">
+                                    <h5 class="card-title"><b>Need for Speed</b></h5>
+                                    <p><i>Electronic Arts, 1994</i></p>
+                                    <p class="card-text">The ultimate street racing experience where you get behind the wheel of exotic cars, speed through stunning tracks, and outrun the police in heart-pounding chases. With stunning graphics and a true sense of speed, you’ll feel the adrenaline rush as you race to victory. </p>
+                                    <button class="btn btn-primary">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="featured">
+                <div class="container">
+                    <h2>Horror</h2> 
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="Images/residentevil.webp" style="height: 350px;" class="card-img-top" alt="Game Image">
+                                <div class="card-body">
+                                    <h5 class="card-title"><b>Resident Evil</b></h5>
+                                    <p><i>Capcom, 1996</i></p>
+                                    <p class="card-text">A nightmare. Survive and uncover the sinister experiments behind the zombie outbreak.</p>
+                                    <button class="btn btn-primary">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="Images/silenthill.jpg" class="card-img-top" alt="Game Image">
+                                <div class="card-body">
+                                    <h5 class="card-title"><b>Silent Hill</b></h5>
+                                    <p><i>Konami, 1999</i></p>
+                                    <p class="card-text">Fear and loneliness. Nothing is at it seems, nightmares are real and you must find your adopted daughter. Descend into madness and horror.</p>
+                                    <button class="btn btn-primary">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="Images/avp2.jpg" style="height: 350px;" class="card-img-top" alt="Game Image">
+                                <div class="card-body">
+                                    <h5 class="card-title"><b>Aliens Vs Predator 2</b></h5>
+                                    <p><i>Monolith Productions, 2001</i></p>
+                                    <p class="card-text">Whoever wins, we lose. Pick a side between the prey or hunter, hunt or be hunted. Only the strongest prevail.</p>
+                                    <button class="btn btn-primary">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+    </main>
+
+
+
+   
+    <footer class="bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>About Us</h5>
+                    <p>Current Date is: <i><span id = "currentDate">Current Date</span></i></p>
+                    <p> We're passionate about bringing back the nostalgia of classic consoles and games, offering a curated selection of vintage titles and accessories. Our mission is to connect gamers with the timeless experiences that shaped the industry. Whether you're a seasoned collector or just discovering the joy of retro gaming, we're here to help you relive the magic. </p>
+                
+                    
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="Index.html">Home</a></li>
+                        <li><a href="#
+                            ">Games</a></li>
+                        <li><a href="Consoles.html">Consoles</a></li>
+                        <li><a href="Accessories.html">Accessories</a></li>
+                        <li><a href = "Register.html">Register</a></li>
+                        <li><a href="Login.html">Login</a></li>
+                        <li><a href="Membership.html">Memberships</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact Us</h5>
+                    <p>Get in touch with us for any inquiries.</p>
+                    <ul>
+                        <li>Email: <a href="mailto:info@retrogameshub.com">info@retrogameshub.com</a></li>
+                        <li>Phone: +1234567890</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+    <script src = "Javascript/date.js"></script>
+    <script src = "Javascript/action.js"></script>
+</body>
+</html>
