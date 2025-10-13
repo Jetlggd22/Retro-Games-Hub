@@ -1,5 +1,22 @@
 # Retro-Games-Hub
-This project was a college assignment which was meant to demonstrate knowledge in Node, Javascript, UI elements, responsive design, Express, JSON and SQL. The project was for students who already had knowledge in these fields and it was called "Fast Lane", meaning on completion, students pass the class.
-The website runs on a local http-server in combination with a node file contain all endpoints for deletion, login, registration, loading of products, editing, uploading and connection. 
-Json file was just used to demonstrate knowledge of json value writing out on the page. 
-Cart functionality was made in combination with javascript, node and sql. When the user selects a product or multiple products, the price is dynamically calculated but its only a simulation. Upon selecting the checkout button, the whole reciept including ID of customer, price, quantity, type of payment are saved inside the database, the website clears the page and cart. 
+Ovaj projekat predstavljao je demonstraciju praktičnog znanja iz oblasti Node.js, Express.js, SQL i JavaScript-a, sa posebnim fokusom na razvoj korisničkog interfejsa, responzivni dizajn, rad sa JSON formatom i implementaciju osnovnih funkcionalnosti web aplikacije.
+
+Aplikacija funkcioniše lokalno, koristeći http-server u kombinaciji sa Node.js fajlom koji definiše sve ključne API endpoint-e:
+    - registraciju korisnika
+    - prijavu 
+    - brisanje korisničkih naloga
+    - prikaz proizvoda
+    - uređivanje i dodavanje novih proizvoda
+    - povezivanje sa bazom podataka
+
+Iako je JSON fajl korišćen samo u svrhu demonstracije formatiranja i prikaza podataka na stranici, ostatak aplikacije oslanja se na realnu obradu podataka putem SQL baze, jer je tako zadatak zahtjevao.
+
+Funkcionalnost korpe
+Sistem korpe razvijen je kombinacijom JavaScript-a, Node-a i SQL-a. Kada korisnik odabere jedan ili više proizvoda, cijena se dinamički izračunava — iako je sama kupovina simulacija, klikom na dugme, generiše se kompletan račun koji se cuva u bazu podataka.
+Racun sadrzi:
+    - ID korisnika
+    - ukupnu cijenu
+    - količinu proizvoda
+    - tip plaćanja (pouzece, klarna, paypal)
+
+Nakon toga, sadržaj korpe se briše, a korisniku se prikazuje prazan interfejs, čime je simuliran završetak kupovine.
