@@ -7,10 +7,6 @@ Iako je JSON fajl korišćen samo u svrhu demonstracije formatiranja i prikaza p
 
 Funkcionalnost korpe
 Sistem korpe razvijen je kombinacijom JavaScript-a, Node-a i SQL-a. Kada korisnik odabere jedan ili više proizvoda, cijena se dinamički izračunava — iako je sama kupovina simulacija, klikom na dugme, generiše se kompletan račun koji se cuva u bazu podataka.
-Racun sadrzi:
-    - ID korisnika
-    - ukupnu cijenu
-    - količinu proizvoda
-    - tip plaćanja (pouzece, klarna, paypal)
+Racun sadrzi: ID korisnika, ukupnu cijenu, količinu proizvoda, tip plaćanja (pouzece, klarna, paypal).
 
 Nakon toga, sadržaj korpe se briše, a korisniku se prikazuje prazan interfejs, čime je simuliran završetak kupovine.
